@@ -1,0 +1,16 @@
+Test Results for SmartPad Customer Feedback App:
+
+1. Homepage loads correctly -> PASS
+   Reason: Title contains 'SmartPad'
+
+2. Submit feedback with valid details -> PASS
+   Reason: Confirmation message 'Thank you for your feedback' is displayed
+
+3. Submit feedback with empty fields -> PASS
+   Reason: Validation messages for 'Name is required' and 'Feedback is required' are displayed
+
+4. Feedback list is displayed after submission -> PASS
+   Reason: Submitted feedback appears in the list
+
+5. UI elements presence -> PASS
+   Reason: Input fields and submit button are visible
